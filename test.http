@@ -1,1 +1,12 @@
-GET http://localhost:3000
+GET http://localhost:3000/files
+
+### 
+
+POST http://localhost:3000/files
+Content-Type: application/json
+
+{
+  "name": "test23",
+  "path": "test23.txt",
+  "size": 120
+}

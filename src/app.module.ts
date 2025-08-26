@@ -1,10 +1,12 @@
 import { Module } from '@nestjs/common';
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
+import { PrismaModule } from './prisma/prisma.module';
+import { FilesModule } from './files/files.module';
 
 // decorator 함수
 @Module({
-  imports: [],
+  imports: [PrismaModule, FilesModule],
   controllers: [AppController],
   providers: [AppService],
 })
